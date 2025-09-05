@@ -1,0 +1,73 @@
+@font-face {
+    font-family: 'digital';
+    src: url("fonts/DigitalPixel/DigitalPixelV8-Regular_0.otf");
+}
+
+@font-face {
+    font-family: 'minecraft';
+    src: url("fonts/50WaysMinecraft/50WaystoDieinMinecraft-Regular.otf");
+}
+
+body {
+    background-color: #444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'minecraft';
+    color: chartreuse;
+    font-size: 10pt;
+}
+
+p {
+    font-size: 10pt;
+    display: inline;
+}
+
+.screen {
+    border: #aaa solid;
+    border-radius: 10px;
+    width: 800px;
+    height: 600px;
+    background-color: #111;
+    padding: 1em;
+    overflow-y: auto;
+}
+
+.line {
+    display: flex;
+}
+
+.input {
+    display: inline;
+    padding-left: 2px;
+}
+
+.input-text {
+    margin-top: 11px;
+    background-color: #111;
+    color: chartreuse;
+    font-family: 'minecraft';
+    font-size: 10pt;
+    border: none;
+    resize: none;
+}
+
+.input-text:focus {
+    border: none;
+    outline: none;
+}
+
+.dir {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.text-file p{
+    display: block;
+    text-align: justify;
+}
+
+pre {
+    font-family: 'minecraft';
+    font-size: 10pt;
+}
