@@ -909,4 +909,4 @@ Fogo, me assista
         Samuca
 
 
-***veja .firewalk.txt para chave de interpretação</pre>`
+***veja ~/.firesecret.txt para chave de interpretação</pre>`
